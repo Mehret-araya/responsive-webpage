@@ -1,0 +1,63 @@
+/* ================= GENERAL STYLES ================= */
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+
+/* ================= PRODUCT CARD HOVER ================= */
+
+
+.card {
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+
+}
+
+
+
+/* ================= BUTTON HOVER ================= */
+
+
+.btn {
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.btn:hover {
+
+    transform: scale(1.05);
+
+}
+
+
+
+/* ================= HERO IMAGE EFFECT ================= */
+
+
+.hero {
+
+    transition: transform 0.5s ease;
+
+}
+
+
+.hero:hover {
+
+    transform: scale(1.05);
+
+}
