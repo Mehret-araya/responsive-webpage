@@ -1,150 +1,63 @@
-# 🛍️ TechStore – Responsive E-Commerce Landing Page
+# TechStore
 
-**Author:** Mehret Araya
-**Internship:** Saiket Systems – Full Stack Development Internship
-**Task:** Task 2 – Responsive Web Page
-**Completed:** July 2026
+TechStore is a responsive storefront landing page for browsing a small collection of everyday technology products. It is built with HTML, CSS, Bootstrap, and vanilla JavaScript, with no build step or application framework.
 
----
+## Features
 
-# 📖 Project Overview
+- Responsive navigation and page sections for products, store information, testimonials, and contact.
+- Product cards with accessible basket feedback. The item count is held in memory for the current page session; checkout and payment are not implemented.
+- Contact form with required-field and email validation. Submissions are handled in the browser and are **not sent** to an email address or server.
+- Keyboard focus styling, a skip link, screen-reader announcements, and reduced-motion support.
+- Product photography loaded from Unsplash and Bootstrap assets loaded from jsDelivr.
 
-**TechStore** is a modern, responsive e-commerce landing page developed as part of my **Full Stack Development Internship at Saiket Systems**.
+## Technologies
 
-The goal of this project was to build a visually appealing and user-friendly online shopping landing page using modern frontend technologies. The website is fully responsive, ensuring an excellent user experience across desktops, tablets, and mobile devices.
+- HTML5
+- CSS3
+- Bootstrap 5.3.7 (CDN)
+- Vanilla JavaScript
 
-This project demonstrates my understanding of responsive web design, JavaScript interactivity, Bootstrap components, and clean frontend development practices.
-
----
-
-# ✨ Features
-
-* ✅ Fully Responsive Design
-* ✅ Modern Navigation Bar
-* ✅ Hero Section with Call-to-Action
-* ✅ Product Showcase Grid
-* ✅ Dark/Light Mode Toggle
-* ✅ Smooth Scrolling Navigation
-* ✅ Contact Form with JavaScript Validation
-* ✅ Customer Testimonials Section
-* ✅ Newsletter Subscription Section
-* ✅ Footer with Social Media Links
-* ✅ Clean and Interactive User Interface
-
----
-
-# 🛠️ Technologies Used
-
-* HTML5
-* CSS3
-* Bootstrap 5
-* JavaScript (Vanilla JavaScript)
-* Font Awesome Icons
-* Google Fonts
-
----
-
-# 📁 Project Structure
+## Project structure
 
 ```text
-TechStore/
-│── index.html
-│── style.css
-│── script.js
-│── README.md
-│
-├── images/
-│   ├── hero-image.jpg
-│   ├── product-1.jpg
-│   ├── product-2.jpg
-│   ├── product-3.jpg
-│   └── ...
+responsive-webpage/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── README.md
 ```
 
----
+## Run locally
 
-# 🚀 Getting Started
+No package installation or compilation is required. From the project directory, either open `index.html` in a browser or start a local static server:
 
-Follow these steps to run the project on your computer:
+```sh
+python -m http.server 8000
+```
 
-1. Clone or download this repository.
-2. Open the project folder.
-3. Open `index.html` in your web browser.
+Then visit <http://localhost:8000>. In VS Code, the Live Server extension is another option. The Bootstrap stylesheet and script, and the product photos, are remote assets; an internet connection is needed to load them.
 
-**OR**
+## Screenshots
 
-Open the project using **Visual Studio Code** and run it with the **Live Server** extension for the best experience.
+Add screenshots to a `screenshots/` directory and replace these placeholders when captures are available:
 
-No installation or additional dependencies are required.
+| View | Screenshot |
+| --- | --- |
+| Desktop | `screenshots/desktop.png` |
+| Mobile | `screenshots/mobile.png` |
 
----
+## Future improvements
 
-# 📸 Screenshots
+- Connect the contact form to a real submission service, with appropriate privacy and spam protections.
+- Add a persistent cart and a checkout flow backed by a suitable service.
+- Add product search, category filters, and detailed product pages.
+- Store optimized product images locally or use a managed image service.
+- Capture and add desktop and mobile screenshots.
 
-You can include screenshots of the following sections:
+## Author
 
-* Home Page
-* Products Section
-* Dark Mode
-* Contact Form
-* Mobile Responsive View
+The repository README and Git commit history identify the author as **Mehret Araya**. The commit history uses `mehretaraya499@gmail.com`, which is also the contact email in the original project README. The repository is associated with [Mehret-araya on GitHub](https://github.com/Mehret-araya).
 
----
-
-# 🎯 What I Learned
-
-This project helped me improve my skills in:
-
-* Responsive web design using Bootstrap 5
-* HTML5 semantic structure
-* CSS3 styling and layouts
-* JavaScript DOM manipulation
-* Form validation
-* Dark mode implementation using `localStorage`
-* Event handling
-* Smooth scrolling navigation
-* Writing clean, organized, and maintainable code
-
----
-
-# 💡 Future Improvements
-
-Possible enhancements for this project include:
-
-* Shopping Cart functionality
-* Product Search
-* Product Filtering by Category
-* User Authentication
-* Backend Integration
-* Payment Gateway Integration
-* Product Details Page
-
----
-
-# 📝 Project Information
-
-This project was developed as part of the **Saiket Systems Full Stack Development Internship**.
-
-It is intended for educational purposes and demonstrates frontend web development skills using HTML, CSS, Bootstrap, and JavaScript.
-
-All source code was written by me as part of my internship learning experience.
-
----
-
-# 👨‍💻 Author
-
-**Mehret Araya**
-
-📧 **Email:** [mehretaraya499@gmail.com](mailto:mehretaraya499@gmail.com)
-
-🐙 **GitHub:** https://github.com/Mehret-araya
-
-💼 **LinkedIn:** *(Add your LinkedIn profile URL here)*
-
----
-
-# ⭐ Thank You
-
-Thank you for taking the time to view this project.
-
-I welcome feedback, suggestions, and opportunities to learn and improve as a Full Stack Web Developer.
+The original README also described this project as part of a Saiket Systems internship; that attribution is retained here only as project-provided background and has not been independently verified.
