@@ -59,19 +59,19 @@
                 <div class="row g-4">
                     <div class="col-sm-6 col-lg-3"><article class="card product-card h-100">
                         <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=700&amp;auto=format&amp;fit=crop&amp;q=85" class="card-img-top" alt="Laptop" loading="lazy">
-                        <div class="card-body text-center"><h3 class="card-title h5">Laptop</h3><p class="product-price">$999</p><button type="button" class="btn btn-primary add-to-cart">Buy Now</button></div>
+                        <div class="card-body text-center"><h3 class="card-title h5">Laptop</h3><p class="product-price">$999</p><button type="button" class="btn btn-primary add-to-cart">Add to Basket</button></div>
                     </article></div>
                     <div class="col-sm-6 col-lg-3"><article class="card product-card h-100">
                         <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700&amp;auto=format&amp;fit=crop&amp;q=85" class="card-img-top" alt="Smartphone" loading="lazy">
-                        <div class="card-body text-center"><h3 class="card-title h5">Smartphone</h3><p class="product-price">$799</p><button type="button" class="btn btn-primary add-to-cart">Buy Now</button></div>
+                        <div class="card-body text-center"><h3 class="card-title h5">Smartphone</h3><p class="product-price">$799</p><button type="button" class="btn btn-primary add-to-cart">Add to Basket</button></div>
                     </article></div>
                     <div class="col-sm-6 col-lg-3"><article class="card product-card h-100">
                         <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700&amp;auto=format&amp;fit=crop&amp;q=85" class="card-img-top" alt="Headphones" loading="lazy">
-                        <div class="card-body text-center"><h3 class="card-title h5">Headphones</h3><p class="product-price">$199</p><button type="button" class="btn btn-primary add-to-cart">Buy Now</button></div>
+                        <div class="card-body text-center"><h3 class="card-title h5">Headphones</h3><p class="product-price">$199</p><button type="button" class="btn btn-primary add-to-cart">Add to Basket</button></div>
                     </article></div>
                     <div class="col-sm-6 col-lg-3"><article class="card product-card h-100">
                         <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=700&amp;auto=format&amp;fit=crop&amp;q=85" class="card-img-top" alt="Smart watch" loading="lazy">
-                        <div class="card-body text-center"><h3 class="card-title h5">Smart Watch</h3><p class="product-price">$299</p><button type="button" class="btn btn-primary add-to-cart">Buy Now</button></div>
+                        <div class="card-body text-center"><h3 class="card-title h5">Smart Watch</h3><p class="product-price">$299</p><button type="button" class="btn btn-primary add-to-cart">Add to Basket</button></div>
                     </article></div>
                 </div>
             </div>
@@ -110,6 +110,7 @@
                         <div class="mb-3"><label class="form-label" for="message">Message</label><textarea class="form-control" id="message" name="message" rows="5" placeholder="Write your message" required></textarea></div>
                         <div class="text-center"><button type="submit" class="btn btn-primary btn-lg">Send Message</button></div>
                     </form>
+                    <p id="formStatus" class="form-status mt-3 mb-0" role="status" aria-live="polite" tabindex="-1" hidden></p>
                 </div></div>
             </div>
         </section>
@@ -127,6 +128,7 @@
         </div>
     </footer>
 
+    <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" defer></script>
     <script src="js/script.js" defer></script>
 </body>
